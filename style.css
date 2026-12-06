@@ -1,0 +1,451 @@
+p  ,span   {
+    font-family: "roboto";
+}
+
+h1 ,  h2 , h3 {
+    font-family: "black ops one";
+}
+
+header {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+}
+.header-left , .header-right {
+    font-family: "Righteous";
+    font-weight: 300;
+    font-size: clamp(14px, 1.5vw, 20px);
+    font-style: normal;
+    display: flex;
+    cursor: pointer;
+}
+
+
+.header-left a {
+    padding: 0px 15px;
+    color: white;
+    border-right: 1px solid white;
+    transition: all 0.3s ease; 
+
+}
+.header-left a:last-child {
+    border: none;
+}
+.header-right span {
+    
+    padding: 0px 15px;
+    color: white;
+    border-right: 1px solid black;
+    border-left: 1px solid white;
+    transition: all 0.3s ease; 
+}
+.header-right span:first-child {
+    border: none;
+}
+.header-left a:hover {
+    color: gray;
+    
+}
+.header-right span:hover {
+    background-color: black;
+    color: gray;
+    border-radius: 2px; 
+    
+}
+.header-left a:active {
+    background-color: black;
+    color: gray; 
+    transform: scale(0.9);
+    
+    
+    
+}
+.hero {
+    position: relative;
+    width: 100%;
+    height: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hero-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    
+}
+.hero-overlay {
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.hero-content {
+    position: absolute;
+    padding: 0;
+    top: 12vh;
+    left: 8vw;
+    max-width: 700px;
+    color: white;
+    text-align: left;
+    z-index: 3;
+}
+.hero-p1 {
+    font-size: clamp(14px, 1.5vw, 20px);
+    letter-spacing: 4px;
+    
+}
+.hero-p2 {
+    font-size: clamp(24px, 3.5vw, 40px);
+    margin: 0;
+    letter-spacing: 3px;
+}
+.hero-p3 {
+    font-size: clamp(10px, 1vw, 12px);
+    margin: 0;
+}
+
+.hero-bt {
+    font-family: "Bebas Neue";
+    font-size: 20px;
+    margin-top: 32px;
+    border-radius: 8px;
+    padding: 10px 24px;
+    border: 2px solid #2f8dff ;
+    background-color: #2f8dff;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.hero-bt:hover {
+    padding: 10px 24px;
+    border: 2px solid #0a2e5c ;
+    background-color: #0a2e5c;
+
+}
+.hero-bt:active {
+    padding: 10px 24px;
+    border: 2px solid #0a2e5c;
+    background-color: #0a2e5c;
+    transform: scale(0.96);
+}
+.contact-trigger {
+    display: none;
+}
+.contact-info {
+    display: flex;
+}
+@media screen and (max-width: 450px) {
+    header {
+        padding: 15px 6px;
+    }
+
+    .header-left,
+    .header-right {
+        font-size: 14px;
+    }
+
+    .header-left a,
+    .contact-trigger {
+        padding: 0 6px;
+    }
+}
+
+@media screen and (max-width:768px) {
+
+    .header-right{
+        position: relative;
+    }
+    .contact-trigger {
+        display: block;
+        cursor: pointer;
+        padding: 0 10px;
+        color: white;
+    }
+    .contact-trigger span {
+        font-family:"Righteous" ;
+    }
+    .contact-trigger:hover {
+        color: gray;
+    }
+    .contact-info {
+        display: none;             /* در حالت عادی مخفی است */
+        position: absolute;
+        top: 100%;                 /* دقیقاً زیر هدر باز می‌شود */
+        right: 0;                  /* راست‌چین نسبت به هدر */
+        background-color: #000;    /* رنگ پس‌زمینه دراپ‌داون */
+        flex-direction: column;    /* آیتم‌ها زیر هم قرار می‌گیرند */
+        min-width: 200px;
+        border: 1px solid #333;
+        border-radius: 18px;
+        padding: 8px 0;
+        z-index: 100;              /* قرارگیری روی تصویر Hero */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.8);
+    }
+    .contact-info span {
+        font-family:"Arial" ;
+    }
+    .header-right:hover .contact-info {
+        display: flex;
+    }
+    .contact-info span {
+        border: none !important;  /* حذف بوردرهای قبلی حالت دسکتاپ */
+        padding: 10px 15px;
+        white-space: nowrap;      /* جلوگیری از شکستن خطوط */
+        font-size: 14px;
+    }
+    .contact-info span:hover {
+        color: gray;
+    }
+
+}
+
+.servicess {
+    display: flex;
+    flex-direction: column;
+    padding: 100px 0;
+    margin: 0;
+}
+.servicess-paragraph {
+    
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.servicess-paragraph p{
+    font-family: "Bebas Neue";
+}
+
+.servicess-p1  {
+    margin: 0px 0 4px 0;
+    font-size: clamp(20px, 2.5vw, 40px);
+    font-weight: 500;
+    
+}
+.servicess-p2 {
+    margin: 0 0 0px 0;
+    font-size: clamp(12px, 1vw, 18px);
+    
+}
+.servicess-cards{   
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: min(90%, 1000px);
+    margin: 50px auto 0;
+}
+.card-1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 0 12px;
+    width: 200px;
+    min-height: 250px;
+    box-shadow:  0px 2px 8px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+.card-1 button {
+    font-family: "Bebas Neue";
+    font-size: 16px;
+}
+.card-1:hover  {
+    transform: scale(1.03);
+    box-shadow:  0px 2px 8px rgba(0,0,0,0.2);
+}
+.circle {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.circle i {
+    color: #2f8dff;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    
+}
+
+.card-1 button {
+    padding: 8px;
+    border: 0 solid ;
+    background-color: #2f8dff;
+    color: white;
+    border-radius: 8px;
+    margin-top: auto;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+.card-1:hover button{
+    background-color: #0a2e5c;
+}
+.card-1:hover .circle i{
+    color: #0a2e5c;
+    transform: scale(1.2);
+}
+.card-1:hover .circle{
+    box-shadow:  0px 2px 8px rgba(0,0,0,0.3);
+}
+.card-1:active{
+    transform: scale(0.99);
+}
+.main-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    background-color: #0a2e5c;
+    padding: 80px 10%;
+    margin: 0;
+    min-height: 400px;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto
+}
+summary {
+    color: white;
+    font-family: "roboto";
+    max-width: 200px;
+}
+
+
+.footer-column ul {
+    list-style: none;
+    color: rgba(255, 255, 255, 0.325);
+    padding-left: 0;
+    margin: 20px 0 0 0;
+    max-width: 200px;
+    font-size: 12px;
+}
+.footer-column a {
+    list-style: none;
+    color: rgba(255, 255, 255, 0.325);
+    font-size: 12px;
+}
+
+.footer-column i{
+    padding-right: 4px;
+}
+.footer-column li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.footer-column ul li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.social-icons {
+    display: flex;
+}
+.circle-a {
+    display: flex;
+    flex-direction:row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    height: 12px;
+    width: 28px;
+    border-radius: 10px;
+    background-color: #051d40;
+    margin:  20px 10px 0 0;
+    padding: 2px;
+}
+.circle-a i{
+    color: white;
+    font-size: 20px;
+}
+li {
+    margin: 5px 0 5px 0;
+    padding: 5px 0 5px 0;
+}
+.footer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-column ul .footer-form{
+    margin-top: 10px;
+}
+.footer-form input {
+    background-color: #051d40;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+}
+.footer-form button{
+    font-family: roboto;
+    font-weight: bold;
+    align-self: flex-start;
+    background-color: #5282c9;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.button-submit:hover{
+    color: #5282c9;
+    background-color: #0a2e5c;
+    outline: #fff 1px solid;
+}
+.button-submit:active{
+    transform: scale(0.95);
+}
+.footer-column ul li:last-of-type {
+    border-bottom: none;
+}
+.bottom-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    background-color: #061a34;
+    padding: 20px 10%;
+    margin: 0;
+    color:  rgba(255, 255, 255, 0.555);
+}
+@media screen and (max-width:1024px) {
+    .main-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 50px 30px;
+    }
+    .footer-column {
+        flex: 1 1 calc(50% - 15px);
+        margin: 0 auto;
+    } 
+}
+@media screen and (max-width: 600px) {
+    .main-footer {
+        gap: auto auto;
+    }
+
+    .footer-column {
+        flex: 1 1 100%;
+    }
+    .bottom-footer {
+       flex-direction: column;
+       text-align: center;
+       align-items: center;
+       gap: 12px;
+    }
+}
